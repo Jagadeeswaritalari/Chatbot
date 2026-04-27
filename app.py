@@ -5,7 +5,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain.schema import HumanMessage, AIMessage
 
 # Gemini API Key
-api_key = "AIzaSyB9x4cL_WzeHyx40HKSgEgZVzWNnExBj3k"
+api_key = "YOUR_GEMINI_API_KEY"
 
 os.environ["GOOGLE_API_KEY"] = api_key
 
